@@ -35,7 +35,7 @@
         "symfony/phpunit-bridge": "^4.4|^5.3|^6.0|^7.0",
         "phpstan/phpstan": "2.3.7",
         "phpstan/phpstan-phpunit": "2.1.2",
-        "rector/rector": "2.8.5"
+        "rector/rector": "2.9.2"
     },
     "suggest": {
         "ext-tidy": "Used to clean up given HTML and to avoid problems with bad HTML structure."
